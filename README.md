@@ -90,7 +90,7 @@ DueSync collects no data and shares nothing with third parties. All information 
 
 ## About this repository
 
-This repository hosts the DueSync website, published with GitHub Pages at **[duesync.github.io](https://duesync.github.io/)**. The page is a single `index.html` file; to update it, edit that file and commit.
+This repository hosts the DueSync webpage, published with GitHub Pages at **[duesync.github.io](https://duesync.github.io/)**.
 
 ---
 
