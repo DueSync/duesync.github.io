@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DueSync - Credit Card Manager | Android App</title>
+<meta name="description" content="Never miss a credit card due date again. Your private bill & payment manager. Finance app by Mahendra S Choudhary, free to download on Google Play.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="https://play-lh.googleusercontent.com/EYL9KASJKQdvSw4KIsWdwG2EcK707z6mIgXORZtXdgYsnLANuy92GgkI8G7k0EuCdLTvlp9Wq7Qq2kutniWo=w200-rw" type="image/png">
+<link rel="apple-touch-icon" href="https://play-lh.googleusercontent.com/EYL9KASJKQdvSw4KIsWdwG2EcK707z6mIgXORZtXdgYsnLANuy92GgkI8G7k0EuCdLTvlp9Wq7Qq2kutniWo=w180">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DueSync - Credit Card Manager">
+<meta property="og:description" content="Never miss a credit card due date again. Your private bill & payment manager.">
+<meta property="og:image" content="https://play-lh.googleusercontent.com/Ir8suP27s9EWmQs7qYWLo9Furd_46xghhDlGsl6Z8ww331LFoQyYEdxQ7ebvvHa289JsM8_uCB_dGkd0bGFKoQ=w1000-h1500-p">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://play-lh.googleusercontent.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{--cream:#fbf8f3;--ink:#0f172a;--text:#475569;--sky:#0ea5e9;--sky-bg:#f0f9ff;--sky-ink:#0369a1;--amber:#f59e0b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--cream);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+::selection{background:#bae6fd}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:12px;z-index:30;padding:12px 12px 0}
+.nav-in{max-width:64rem;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(0,0,0,.05);border-radius:28px;padding:8px 12px;box-shadow:0 10px 25px -8px rgba(124,45,18,.08)}
+.logo{display:flex;align-items:center;gap:12px;min-width:0;padding-left:4px;font-weight:600;color:var(--ink)}
+.logo img{width:36px;height:36px;border-radius:12px}
+.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#menu{display:none;list-style:none;width:100%;flex-direction:column;gap:4px;padding-bottom:4px;font-size:.875rem;font-weight:500}
+#menu.open{display:flex}
+#menu a{display:block;padding:8px 16px;border-radius:999px;transition:.15s}
+#menu a:hover{background:var(--sky-bg);color:var(--sky-ink)}
+.burger{width:40px;height:40px;display:grid;place-items:center;border:0;background:none;border-radius:8px;cursor:pointer;color:#334155}
+.burger:hover{background:#f1f5f9}
+@media(min-width:768px){.burger{display:none}#menu,#menu.open{display:flex;flex-direction:row;width:auto;align-items:center;padding:0}}
+
+/* hero */
+header{position:relative;overflow:clip}
+.blob{position:absolute;border-radius:50%;filter:blur(64px);pointer-events:none}
+.hero{position:relative;max-width:72rem;margin:0 auto;display:grid;gap:64px;align-items:center;padding:56px 20px 80px}
+@media(min-width:768px){.hero{grid-template-columns:1fr auto;padding:80px 20px 112px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#fff;padding:4px 12px;border-radius:999px;font-size:.75rem;font-weight:500;color:#334155;box-shadow:0 1px 2px rgba(0,0,0,.05),0 0 0 1px rgba(0,0,0,.05)}
+h1{margin-top:24px;font-size:2.25rem;line-height:1.1;font-weight:600;letter-spacing:-.025em;color:var(--ink)}
+@media(min-width:640px){h1{font-size:3.5rem}}
+.squiggle{margin-top:12px;width:160px;height:12px;color:#38bdf8}
+.tagline{margin-top:24px;max-width:36rem;font-size:1.125rem}
+.badge{display:inline-flex;margin-top:36px;transition:transform .15s}
+.badge:hover{transform:translateY(-2px)}
+.badge img{height:71px;width:auto;max-width:none;margin:-12px}
+
+/* phone frame */
+.phone{position:relative;flex:none;background:var(--ink);padding:7px;border-radius:35px;box-shadow:0 25px 50px -12px rgba(0,0,0,.25)}
+.phone img{border-radius:28px;background:#1e293b;width:100%;height:auto}
+.hero-visual{position:relative;margin:0 auto;padding:0 40px}
+.hero-visual .bg{position:absolute;left:0;right:0;top:40px;bottom:0;border-radius:42% 58% 55% 45%/48% 42% 58% 52%;background:linear-gradient(135deg,#bae6fd,#ddd6fe,#fecdd3)}
+.hero-visual .phone{width:15rem;transform:rotate(-2deg)}
+@media(min-width:640px){.hero-visual .phone{width:16rem}}
+.float{position:absolute;right:-4px;bottom:64px;transform:rotate(3deg);background:#fff;padding:12px 16px;border-radius:16px;box-shadow:0 20px 25px -5px rgba(15,23,42,.1);font-size:1.5rem;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:6px}
+.float svg{color:var(--sky)}
+
+/* about */
+section{scroll-margin-top:90px}
+#why{padding:64px 12px}
+@media(min-width:768px){#why{padding:96px 12px}}
+.about{max-width:72rem;margin:0 auto;background:#fff;border-radius:40px;padding:24px;box-shadow:0 1px 2px rgba(0,0,0,.05);outline:1px solid rgba(0,0,0,.05);display:grid;gap:48px;align-items:start}
+@media(min-width:640px){.about{padding:48px}}
+@media(min-width:1024px){.about{grid-template-columns:auto 1fr}.about .side{position:sticky;top:112px}}
+.side{position:relative;margin:0 auto}
+.side .bg{position:absolute;inset:-24px;border-radius:48px;background:#fef3c7}
+.side .phone{width:14rem;transform:rotate(2deg)}
+.tag{display:inline-block;background:var(--sky-bg);color:var(--sky-ink);padding:4px 12px;border-radius:999px;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+h2{font-size:1.875rem;line-height:1.2;font-weight:600;letter-spacing:-.025em;color:var(--ink)}
+.about h2{margin-top:16px}
+@media(min-width:640px){.about h2{font-size:2.25rem}}
+.desc{margin-top:24px;line-height:1.75;overflow:hidden}
+.desc.folded{max-height:20rem;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.desc b{color:var(--ink);font-weight:600}
+.desc h3{margin:20px 0 6px;font-size:1.05rem;font-weight:600;color:var(--ink)}
+.desc ul{list-style:none;display:grid;gap:6px}
+.more{margin-top:20px;border:0;border-radius:999px;background:var(--ink);color:#fff;padding:8px 20px;font:500 .875rem Poppins,sans-serif;cursor:pointer;transition:.15s}
+.more:hover{background:#334155}
+
+/* screens */
+#screenshots{padding:64px 0}
+.wrap{max-width:72rem;margin:0 auto;padding:0 20px}
+.center{text-align:center}
+.shots{display:flex;gap:20px;overflow-x:auto;margin-top:40px;padding:8px 4px 28px;scroll-snap-type:x proximity}
+.shots .phone{height:28rem;box-shadow:0 20px 25px -5px rgba(15,23,42,.15);scroll-snap-align:center}
+.shots .phone img{height:100%;width:auto}
+
+/* reviews */
+#testimonial{padding:64px 0}
+@media(min-width:768px){#testimonial{padding:96px 0}}
+.cols{margin-top:40px;columns:1;column-gap:20px}
+@media(min-width:768px){.cols{columns:2}}
+@media(min-width:1024px){.cols{columns:3}}
+figure{break-inside:avoid;margin-bottom:20px;border-radius:28px;padding:28px}
+.stars{color:var(--amber)}
+blockquote{margin-top:12px;font-size:.95rem;line-height:1.7;color:#334155}
+figcaption{margin-top:20px;display:flex;align-items:center;gap:12px;font-weight:500;color:var(--ink)}
+figcaption img{width:40px;height:40px;border-radius:50%;background:#fff;object-fit:cover;box-shadow:0 0 0 2px #fff}
+.c1{background:rgba(255,228,230,.7)}.c2{background:rgba(224,242,254,.7)}.c3{background:rgba(254,243,199,.8)}.c4{background:rgba(237,233,254,.7)}
+
+/* footer */
+footer{padding:0 12px 12px}
+.foot{max-width:72rem;margin:0 auto;overflow:clip;border-radius:40px;background:var(--ink);color:#94a3b8}
+.foot-top{position:relative;display:flex;flex-direction:column;align-items:center;gap:32px;padding:56px 24px;text-align:center}
+@media(min-width:768px){.foot-top{flex-direction:row;justify-content:space-between;text-align:left;padding:56px 48px}}
+.foot-top .glow{position:absolute;right:-40px;top:-96px;width:256px;height:256px;border-radius:50%;background:rgba(14,165,233,.2);filter:blur(64px);pointer-events:none}
+.app-id{position:relative;display:flex;align-items:center;gap:16px;text-align:left}
+.app-id img{width:64px;height:64px;border-radius:16px}
+.app-id p:first-child{font-size:1.25rem;font-weight:600;color:#fff}
+.app-id p:last-child{font-size:.875rem}
+.foot .badge{margin-top:0;position:relative}
+.foot-bot{border-top:1px solid rgba(255,255,255,.1);padding:24px;font-size:.875rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(min-width:768px){.foot-bot{padding:24px 48px}}
+.foot-bot a{color:#e2e8f0}.foot-bot a:hover{color:#fff}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- Change this ONE line if your Play Store link ever changes -->
+<script>var PLAY_URL="https://play.google.com/store/apps/details?id=com.msc.duesync";</script>
+
+<nav>
+  <div class="nav-in">
+    <a href="#home" class="logo">
+      <img src="https://play-lh.googleusercontent.com/EYL9KASJKQdvSw4KIsWdwG2EcK707z6mIgXORZtXdgYsnLANuy92GgkI8G7k0EuCdLTvlp9Wq7Qq2kutniWo=w200-rw" alt="" width="36" height="36">
+      <span>DueSync - Credit Card Manager</span>
+    </a>
+    <button class="burger" id="burger" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul id="menu">
+      <li><a href="#why">About</a></li>
+      <li><a href="#screenshots">Screens</a></li>
+      <li><a href="#testimonial">Reviews</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="home">
+  <div class="blob" style="left:-96px;top:40px;width:288px;height:288px;background:rgba(254,205,211,.5)" aria-hidden="true"></div>
+  <div class="blob" style="right:0;top:160px;width:320px;height:320px;background:rgba(186,230,253,.6)" aria-hidden="true"></div>
+  <div class="hero">
+    <div>
+      <div class="chips">
+        <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>1K+</span>
+        <span class="chip">Finance</span>
+        <span class="chip">★ 4.5</span>
+      </div>
+      <h1>DueSync - Credit Card Manager</h1>
+      <svg class="squiggle" viewBox="0 0 160 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M2 8c30-6 60-6 90-2s46 2 66-2"/></svg>
+      <p class="tagline">Never miss a credit card due date again. Your private bill &amp; payment manager.</p>
+      <a class="badge play" href="#"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="186" height="71"></a>
+    </div>
+    <div class="hero-visual">
+      <div class="bg" aria-hidden="true"></div>
+      <div class="phone"><img src="https://play-lh.googleusercontent.com/Ir8suP27s9EWmQs7qYWLo9Furd_46xghhDlGsl6Z8ww331LFoQyYEdxQ7ebvvHa289JsM8_uCB_dGkd0bGFKoQ=w600-rw" alt="DueSync dashboard" width="300" height="600"></div>
+      <div class="float"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>1K+</div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="why">
+    <div class="about">
+      <div class="side">
+        <div class="bg" aria-hidden="true"></div>
+        <div class="phone"><img src="https://play-lh.googleusercontent.com/g_YcIc9XGngA8GobmGmFbuqEkSWcCpTfhEgEfA75DjSsucvuLgUhCwRxKfmJLBSxIkzACxkY-QFs6aX70HvTkA=w560-rw" alt="DueSync cards screen" width="280" height="560" loading="lazy"></div>
+      </div>
+      <div>
+        <span class="tag">About</span>
+        <h2>DueSync - Credit Card Manager</h2>
+        <div class="desc folded" id="desc">
+          <p>Tired of juggling multiple credit card due dates, tracking different billing cycles, and worrying about late fees? Take control of your finances with <b>DueSync</b>, the simple, secure, and smart way to manage all your credit card bills in one private, offline-first app.</p>
+          <p style="margin-top:12px"><b>Sync your dues with DueSync!</b> Our core principle is simple: your data is yours, and it never leaves your device.</p>
+
+          <h3>🔒 100% Private &amp; Offline</h3>
+          <ul>
+            <li>➤ No accounts, no sign-ups, no internet connection required. All your financial information is stored securely and locally on your phone, not on any servers.</li>
+            <li>➤ Lock the app with a passcode or biometrics for an extra layer of security. Your privacy is even protected in the recent apps list with an automatic privacy blur.</li>
+          </ul>
+
+          <h3>🔔 Never Miss a Payment</h3>
+          <ul>
+            <li>➤ <b>Add Bill Reminder:</b> Get notified on your card's billing day so you never forget to log a new statement.</li>
+            <li>➤ <b>Due Date Reminder:</b> Receive smart alerts when a payment is due soon.</li>
+            <li>➤ <b>Overdue Alert:</b> Get persistent reminders for any bills that are past their due date.</li>
+            <li>➤ <b>Notification History:</b> View your last 15 alerts in a dedicated, searchable Notification Center.</li>
+          </ul>
+
+          <h3>💳 All Your Cards in One Place</h3>
+          <ul>
+            <li>➤ <b>Multi-Profile Support:</b> Keep personal and work finances completely separate and view a combined "All Profiles" dashboard.</li>
+            <li>➤ <b>Secure Card Storage:</b> Optionally save your full card numbers, expiry, and CVV. This data is encrypted and stored only in your device's secure keychain.</li>
+            <li>➤ <b>Smart OCR Scanner:</b> Add new credit cards by scanning them with your camera. All text recognition happens entirely offline!</li>
+            <li>➤ <b>Easy Management:</b> Add and manage all your credit cards, complete with bank logos and network variants (Visa, Mastercard, RuPay, Amex, etc.).</li>
+            <li>➤ <b>Add-on Cards Support:</b> Link, track, and manage supplementary cards alongside your primary credit cards.</li>
+          </ul>
+
+          <h3>📊 Instant Financial Overview &amp; Insights</h3>
+          <ul>
+            <li>➤ <b>Smart Dashboard:</b> An at-a-glance summary of your "Pending Billed Amount," total credit limit, and overall credit utilization progress.</li>
+            <li>➤ <b>Actionable Alerts:</b> See all overdue bills and upcoming payments in one clean view.</li>
+            <li>➤ <b>Quick Log Pay:</b> Record partial or full payments directly from the dashboard in seconds.</li>
+            <li>➤ <b>Visual Insights:</b> Track your billed vs. paid amounts across different Financial Years with native bar charts.</li>
+          </ul>
+
+          <h3>✨ More Features You'll Love</h3>
+          <ul>
+            <li>➤ <b>Smart Milestone Tracker:</b> Set and track multiple spending goals per card, such as annual fee waivers, sign-up bonuses and custom rewards, with flexible date ranges.</li>
+            <li>➤ <b>Comprehensive History:</b> Filter past transactions by card and jump to detailed parent-bill views with a single tap.</li>
+            <li>➤ <b>Encrypted Backup &amp; Restore:</b> Create a secure, password-protected backup file for any profile and restore it on a new device.</li>
+            <li>➤ <b>Detailed Tracking:</b> Track full, partial, and multiple payments for every single bill.</li>
+            <li>➤ <b>Premium Aesthetics:</b> A sleek, modern UI with Light and True Black Dark Mode (perfect for AMOLED screens) and customizable accent colors.</li>
+            <li>➤ <b>Data Control:</b> Securely reset all data for a specific profile when needed.</li>
+          </ul>
+
+          <p style="margin-top:16px">Take control of your credit card finances, visualize your spending, and say goodbye to late fees for good. Download <b>DueSync</b> today and experience peace of mind!</p>
+          <p style="margin-top:8px"><b>Made with ❤️ in India 🇮🇳</b></p>
+        </div>
+        <button type="button" class="more" id="more" aria-expanded="false">Read more</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <div class="wrap">
+      <h2 class="center">Screens</h2>
+      <div class="shots">
+        <div class="phone"><img src="https://play-lh.googleusercontent.com/Ir8suP27s9EWmQs7qYWLo9Furd_46xghhDlGsl6Z8ww331LFoQyYEdxQ7ebvvHa289JsM8_uCB_dGkd0bGFKoQ=w520-rw" alt="DueSync screenshot 1" width="260" height="520" loading="lazy"></div>
+        <div class="phone"><img src="https://play-lh.googleusercontent.com/g_YcIc9XGngA8GobmGmFbuqEkSWcCpTfhEgEfA75DjSsucvuLgUhCwRxKfmJLBSxIkzACxkY-QFs6aX70HvTkA=w520-rw" alt="DueSync screenshot 2" width="260" height="520" loading="lazy"></div>
+        <div class="phone"><img src="https://play-lh.googleusercontent.com/29KQMDWp7QHEO7F8_qXkNpYWqqEP9WR-HW3GwP-s3War4RHu3LWbL6KqhWVGJG7uO0RMFs2SCiULymZq5aOGVA=w520-rw" alt="DueSync screenshot 3" width="260" height="520" loading="lazy"></div>
+        <div class="phone"><img src="https://play-lh.googleusercontent.com/SjXrUAYhJt8ccGFfMIfGGkYqXHAaHs5QUwKgdv1axBcK5ryYE8RTNCXSYYNERYPVXl2UXqYa6CM5OsfdjiuaCA=w520-rw" alt="DueSync screenshot 4" width="260" height="520" loading="lazy"></div>
+        <div class="phone"><img src="https://play-lh.googleusercontent.com/Tz5COPTFoL_VqgCDL6R-tLvUN1d13gi3CbziNSowc0akIbimgfa7oKzVQarxWw8iESOO_Ej5D9o1Mw1bPPu3=w520-rw" alt="DueSync screenshot 5" width="260" height="520" loading="lazy"></div>
+        <div class="phone"><img src="https://play-lh.googleusercontent.com/GnPl2ezCKQeqqH_JOdiVrdBXOZEF3FwIyAIufr-HOG8rjm8mr1z50WtHMLl4lzIHwenhk0up1yVTh-QIYwjH=w520-rw" alt="DueSync screenshot 6" width="260" height="520" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonial">
+    <div class="wrap">
+      <h2 class="center">Reviews</h2>
+      <div class="cols">
+        <figure class="c1"><div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <blockquote>I install the app and gave my card information bcs I think its creator is trustworthy &amp; the app is offline &amp; secure. I like it but I have some suggestions. The card variant option is not available. The card name and variant VISA etc should be displayed on the card image just l...</blockquote>
+          <figcaption><img src="https://play-lh.googleusercontent.com/a-/ALV-UjVZuR5LZLCKlIaqKtDVcGOzbUqNMBc0p_gZO5D5Wjr8v3DKH4Gg" alt="" loading="lazy">Vimal Babu</figcaption></figure>
+        <figure class="c2"><div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <blockquote>App comes in very handy, just what I need ,clutter free, I don't need to remember due dates. For shared limit cards I just divide the limit between them keeping utilization accurate on dashboard. Well Done..👍</blockquote>
+          <figcaption><img src="https://play-lh.googleusercontent.com/a/ACg8ocJYJjWJvEwGcEU2IVKkc4vE-HbU7AP6Bk3Q-jmbCXTg3tbVnQ=mo" alt="" loading="lazy">Aayush Tripathi</figcaption></figure>
+        <figure class="c3"><div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <blockquote>very good &amp; useful app .</blockquote>
+          <figcaption><img src="https://play-lh.googleusercontent.com/a/ACg8ocKVNVr6UYXoZylSmjjxPHTKTXHVW5TCH34QQn_bZ9TTQ8Sbmg=mo" alt="" loading="lazy">Gias Sk</figcaption></figure>
+        <figure class="c4"><div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <blockquote>Best app to track dues designed by beloved kachra seth</blockquote>
+          <figcaption><img src="https://play-lh.googleusercontent.com/a-/ALV-UjWaS6eHHokdxv5mksrBSbgxKndq3RPElhKWa_zQtzuXfR_kHOh7uA" alt="" loading="lazy">Tushar Garg</figcaption></figure>
+        <figure class="c1"><div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <blockquote>Best of luck Entrepreneur uncle 👍</blockquote>
+          <figcaption><img src="https://play-lh.googleusercontent.com/a/ACg8ocIVabzRFNpKFmq1iDj5rWhuuU4s2RTLkrX-Kk7peI4TIvBFMg=mo" alt="" loading="lazy">Abhishek Dhiwar</figcaption></figure>
+        <figure class="c2"><div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <blockquote>Exceptional. Am update i would like is to integrate shared limit on cards.</blockquote>
+          <figcaption><img src="https://play-lh.googleusercontent.com/a-/ALV-UjUqzSFBaa0oJTwIQj0W0ewBnWOrR9WwHpA9OCqTMaueRxMiW_53lw" alt="" loading="lazy">Anoop Kiran A</figcaption></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div class="foot-top">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="app-id">
+        <img src="https://play-lh.googleusercontent.com/EYL9KASJKQdvSw4KIsWdwG2EcK707z6mIgXORZtXdgYsnLANuy92GgkI8G7k0EuCdLTvlp9Wq7Qq2kutniWo=w200-rw" alt="" width="64" height="64" loading="lazy">
+        <div><p>DueSync - Credit Card Manager</p><p>Finance</p></div>
+      </div>
+      <a class="badge play" href="#"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="186" height="71" loading="lazy"></a>
+    </div>
+    <div class="foot-bot">
+      <p>© <span id="yr"></span> Mahendra S Choudhary. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+      <p><a href="mailto:duesync@outlook.com">duesync@outlook.com</a> · <a href="https://sites.google.com/view/duesync-privacypolicy/" target="_blank" rel="noopener">Privacy Policy</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll("a.play").forEach(function(a){a.href=PLAY_URL;a.target="_blank";a.rel="noopener"});
+document.getElementById("yr").textContent=new Date().getFullYear();
+var b=document.getElementById("burger"),m=document.getElementById("menu");
+b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o)});
+m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){m.classList.remove("open");b.setAttribute("aria-expanded","false")})});
+var d=document.getElementById("desc"),mb=document.getElementById("more");
+mb.addEventListener("click",function(){var f=d.classList.toggle("folded");mb.textContent=f?"Read more":"Show less";mb.setAttribute("aria-expanded",!f)});
+</script>
+</body>
+</html>
