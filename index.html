@@ -108,6 +108,9 @@ figcaption{margin-top:20px;display:flex;align-items:center;gap:12px;font-weight:
 figcaption img{width:40px;height:40px;border-radius:50%;background:#fff;object-fit:cover;box-shadow:0 0 0 2px #fff}
 .c1{background:rgba(255,228,230,.7)}.c2{background:rgba(224,242,254,.7)}.c3{background:rgba(254,243,199,.8)}.c4{background:rgba(237,233,254,.7)}
 
+.reply{margin-top:16px;padding:10px 14px;border-left:3px solid var(--sky);background:rgba(255,255,255,.6);border-radius:0 14px 14px 0;font-size:.85rem}
+.reply b{display:block;font-size:.78rem;color:var(--ink)}
+
 /* footer */
 footer{padding:0 12px 12px}
 .foot{max-width:72rem;margin:0 auto;overflow:clip;border-radius:40px;background:var(--ink);color:#94a3b8}
@@ -153,9 +156,9 @@ footer{padding:0 12px 12px}
   <div class="hero">
     <div>
       <div class="chips">
-        <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>1K+</span>
+        <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg><span data-installs>1K+</span></span>
         <span class="chip">Finance</span>
-        <span class="chip">★ 4.5</span>
+        <span class="chip">★ <span data-rating>4.5</span></span>
       </div>
       <h1>DueSync - Credit Card Manager</h1>
       <svg class="squiggle" viewBox="0 0 160 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M2 8c30-6 60-6 90-2s46 2 66-2"/></svg>
@@ -164,8 +167,8 @@ footer{padding:0 12px 12px}
     </div>
     <div class="hero-visual">
       <div class="bg" aria-hidden="true"></div>
-      <div class="phone"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYhHv4teBQHJYm3VpFANTcQbluVyRVKS3a_tRYnlnRlqUEaqwckvQ_9m_tRy2rlq9So5gedGK_xZbJP1Q6dQD5eR09wRw=w640-rw" alt="DueSync dashboard" width="300" height="600"></div>
-      <div class="float"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>1K+</div>
+      <div class="phone"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYhHv4teBQHJYm3VpFANTcQbluVyRVKS3a_tRYnlnRlqUEaqwckvQ_9m_tRy2rlq9So5gedGK_xZbJP1Q6dQD5eR09wRw=w640-rw" id="heroShot" alt="DueSync dashboard" width="300" height="600"></div>
+      <div class="float"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg><span data-installs>1K+</span></div>
     </div>
   </div>
 </header>
@@ -175,7 +178,7 @@ footer{padding:0 12px 12px}
     <div class="about">
       <div class="side">
         <div class="bg" aria-hidden="true"></div>
-        <div class="phone"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbN9EenW32l8dfYA49NUkmEXAt9_l___m6lO2iAX7jvZZu_va7tgo99QCENe8X8pnBFMiQ4ZQfpBFwpBrJy8F13bMAm--M=w560-rw" alt="DueSync cards screen" width="280" height="560" loading="lazy"></div>
+        <div class="phone"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbN9EenW32l8dfYA49NUkmEXAt9_l___m6lO2iAX7jvZZu_va7tgo99QCENe8X8pnBFMiQ4ZQfpBFwpBrJy8F13bMAm--M=w560-rw" id="aboutShot" alt="DueSync cards screen" width="280" height="560" loading="lazy"></div>
       </div>
       <div>
         <span class="tag">About</span>
@@ -236,7 +239,7 @@ footer{padding:0 12px 12px}
   <section id="screenshots">
     <div class="wrap">
       <h2 class="center">Screens</h2>
-      <div class="shots">
+      <div class="shots" id="shots">
         <div class="phone"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYhHv4teBQHJYm3VpFANTcQbluVyRVKS3a_tRYnlnRlqUEaqwckvQ_9m_tRy2rlq9So5gedGK_xZbJP1Q6dQD5eR09wRw=h900-rw" alt="DueSync screenshot 1" width="260" height="520" loading="lazy"></div>
         <div class="phone"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbN9EenW32l8dfYA49NUkmEXAt9_l___m6lO2iAX7jvZZu_va7tgo99QCENe8X8pnBFMiQ4ZQfpBFwpBrJy8F13bMAm--M=h900-rw" alt="DueSync screenshot 2" width="260" height="520" loading="lazy"></div>
         <div class="phone"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphaoQ-9E1zufjUGQYU4RAQxwWFbZOA0-Gud-nI7h2yjN7-09Z0yCG8rC9Hwp__tA6CmeJ3N1c5E1SgrLU4imdDUSg5FFqDFH=h900-rw" alt="DueSync screenshot 3" width="260" height="520" loading="lazy"></div>
@@ -250,7 +253,7 @@ footer{padding:0 12px 12px}
   <section id="testimonial">
     <div class="wrap">
       <h2 class="center">Reviews</h2>
-      <div class="cols">
+      <div class="cols" id="reviews">
         <figure class="c1"><div class="stars" aria-label="5 out of 5">★★★★★</div>
           <blockquote>I install the app and gave my card information bcs I think its creator is trustworthy &amp; the app is offline &amp; secure. I like it but I have some suggestions. The card variant option is not available. The card name and variant VISA etc should be displayed on the card image just l...</blockquote>
           <figcaption><img src="https://play-lh.googleusercontent.com/a-/ALV-UjVZuR5LZLCKlIaqKtDVcGOzbUqNMBc0p_gZO5D5Wjr8v3DKH4Gg" alt="" loading="lazy">Vimal Babu</figcaption></figure>
@@ -299,6 +302,67 @@ b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttr
 m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){m.classList.remove("open");b.setAttribute("aria-expanded","false")})});
 var d=document.getElementById("desc"),mb=document.getElementById("more");
 mb.addEventListener("click",function(){var f=d.classList.toggle("folded");mb.textContent=f?"Read more":"Show less";mb.setAttribute("aria-expanded",!f)});
+</script>
+<script>
+/* Live Play Store data: reads data.json (written daily by GitHub Actions).
+   If data.json is missing or broken, the page keeps the text written above. */
+(function(){
+function fmt(n){return n>=1e6?n/1e6+'M+':n>=1e3?n/1e3+'K+':n+'+'}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function renderDesc(t){
+  var frag=document.createDocumentFragment(),ul=null;
+  t.split(/\r?\n/).forEach(function(line){
+    line=line.trim();
+    if(!line){ul=null;return}
+    if(line.charAt(0)==='\u27A4'){
+      if(!ul){ul=el('ul');frag.appendChild(ul)}
+      var body=line.replace(/^\u27A4\s*/,''),i=body.indexOf(':'),li=el('li',null,'\u27A4 ');
+      if(i>0&&i<40){li.appendChild(el('b',null,body.slice(0,i+1)));li.appendChild(document.createTextNode(body.slice(i+1)))}
+      else li.appendChild(document.createTextNode(body));
+      ul.appendChild(li);return;
+    }
+    ul=null;
+    if(/^\p{Extended_Pictographic}/u.test(line)&&line.length<90){frag.appendChild(el('h3',null,line.replace(/[\s:\u27A0]+$/,'')));return}
+    var p=el('p',null,line);p.style.marginTop='12px';frag.appendChild(p);
+  });
+  if(frag.childNodes.length<3)return;
+  document.getElementById('desc').replaceChildren(frag);
+}
+function renderShots(s){
+  var base=function(u){return u.split('=')[0]};
+  document.getElementById('heroShot').src=base(s[0])+'=w640-rw';
+  document.getElementById('aboutShot').src=base(s[1]||s[0])+'=w560-rw';
+  var box=document.getElementById('shots');box.textContent='';
+  s.forEach(function(u,i){
+    var w=el('div','phone'),im=el('img');
+    im.src=base(u)+'=h900-rw';im.alt='DueSync screenshot '+(i+1);im.loading='lazy';
+    w.appendChild(im);box.appendChild(w);
+  });
+}
+function renderReviews(list){
+  var box=document.getElementById('reviews');box.textContent='';
+  list.slice(0,6).forEach(function(r,i){
+    var f=el('figure','c'+(i%4+1)),n=Math.max(0,Math.min(5,Math.round(r.score)));
+    var st=el('div','stars','\u2605\u2605\u2605\u2605\u2605'.slice(0,n)+'\u2606\u2606\u2606\u2606\u2606'.slice(0,5-n));
+    st.setAttribute('aria-label',n+' out of 5');f.appendChild(st);
+    var t=r.text.length>280?r.text.slice(0,277).trim()+'...':r.text;
+    f.appendChild(el('blockquote',null,t));
+    if(r.reply){var rp=el('div','reply');rp.appendChild(el('b',null,'Developer reply'));rp.appendChild(document.createTextNode(r.reply.length>220?r.reply.slice(0,217).trim()+'...':r.reply));f.appendChild(rp)}
+    var c=el('figcaption');
+    if(r.avatar){var a=el('img');a.src=r.avatar;a.alt='';a.loading='lazy';c.appendChild(a)}
+    c.appendChild(document.createTextNode(r.name||'Google Play user'));
+    f.appendChild(c);box.appendChild(f);
+  });
+}
+function apply(d){
+  if(d.minInstalls)document.querySelectorAll('[data-installs]').forEach(function(e){e.textContent=fmt(d.minInstalls)});
+  if(d.score)document.querySelectorAll('[data-rating]').forEach(function(e){e.textContent=Number(d.score).toFixed(1)});
+  try{if(d.description)renderDesc(d.description)}catch(e){}
+  try{if(d.screenshots&&d.screenshots.length>=2)renderShots(d.screenshots)}catch(e){}
+  try{if(d.reviews&&d.reviews.length)renderReviews(d.reviews)}catch(e){}
+}
+fetch('data.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(apply).catch(function(){});
+})();
 </script>
 </body>
 </html>
