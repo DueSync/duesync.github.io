@@ -1,0 +1,108 @@
+{
+  "title": "DueSync - Credit Card Manager",
+  "summary": "Never miss a credit card due date again. Your private bill &amp; payment manager.",
+  "description": "Tired of juggling multiple credit card due dates, tracking different billing cycles, and worrying about late fees? Take control of your finances with DueSync, the simple, secure, and smart way to manage all your credit card bills in one private, offline-first app.\n\n\n\nSync your dues with DueSync!\n\n\n\nOur core principle is simple: your data is yours, and it never leaves your device.\n\n\n\n🔒 100% Private & Offline ➠\n\n➤ No accounts, no sign-ups, no internet connection required. All your financial information is stored securely and locally on your phone, not on any servers.\n\n➤ Lock the app with a 4-digit passcode or biometrics for extra security, complete with automatic privacy blur in recent apps.\n\n\n\n🔔 Never Miss a Payment ➠\n\nOur intelligent, automated background reminders keep you on top of every cycle:\n\n➤ Add Bill Reminder: Get notified on your card's billing day so you never forget to log a new statement.\n\n➤ Due Date Reminder: Receive smart alerts when a payment is due soon.\n\n➤ Overdue Alert: Get persistent reminders for any bills past their due date.\n\n➤ Notification Center: View and manage recent reminders in one place.\n\n\n\n💳 All Your Cards in One Place ➠\n\n➤ Multi-Profile Support: Separate personal and work finances and switch between individual profiles or a combined \"All Profiles\" view.\n\n➤ Share Limit & Split Limit Modes: Choose whether each bank pools limits across cards or keeps limits separate in your Wallet without affecting credit bureau utilization.\n\n➤ Secure Card Vault: Optionally save full card numbers, expiry, CVV, and PIN encrypted in your device's secure keychain.\n\n➤ Easy Management: Manage credit cards with bank logos, card designs, and networks (Visa, Mastercard, RuPay, Amex, etc.).\n\n➤ Add-on Cards Support: Link and manage supplementary cards alongside primary credit cards.\n\n\n\n📊 Instant Financial Overview & Insights ➠\n\n➤ Best Card to Use Today: Tap the pending balance card on your dashboard to rank your cards by the longest remaining interest-free window today.\n\n➤ Smart Dashboard: View your pending billed amount, total limit, and credit utilization at a glance.\n\n➤ Categorized Urgency Blocks: Spot Overdue, Due Today, Due Tomorrow, and Later This Month bills with All, Overdue, and Next 7 Days filters.\n\n➤ Quick Log Pay: Record partial or full payments in seconds.\n\n➤ Visual Insights & FY Reports: Explore interactive monthly bar charts and Financial Year (FY) summaries.\n\n\n\n✨ More Features You'll Love ➠\n\n➤ Smart Milestone Tracker: Track spending goals for annual fee waivers, bonuses, and rewards in a visual carousel.\n\n➤ Comprehensive History: Filter bills and payments by bank and card, and open parent statement details with one tap.\n\n➤ Encrypted Backup & Restore: Export password-protected backups for any profile and restore them on another device.\n\n➤ Detailed Tracking: Log full, partial, multiple payments, and refunds per bill.\n\n➤ Midnight Classic UI: Enjoy a floating pill navigation bar, smooth animations, and Light & Dark mode with 8 accent colors.\n\n➤ Data Control: Reset data for a specific profile whenever needed.\n\n\n\nTake control of your credit card finances, maximize interest-free days, and say goodbye to late fees. Download DueSync today!\n\n\n\nMade with ❤️ in India 🇮🇳",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "score": 4.857143,
+  "ratings": 15,
+  "version": "2.5.0",
+  "lastUpdate": 1796668076000,
+  "whatsNew": "What&#39;s New in v2.5.0:<br>• Midnight Classic UI Refresh: Redesigned dashboard, navigation bar, unified dark &amp; light themes, and smoother animations.<br>• Best Card to Use Today: See which card offers the longest interest-free credit period right now.<br>• Share Limit &amp; Split Limit: Configure whether each bank pools credit limits across cards or assigns separate limits.<br>• Enhanced Filters &amp; Dialogs: Added bank &amp; card sub-filters in History, urgency grouping on Dashboard, and other design enhancements.",
+  "icon": "https://play-lh.googleusercontent.com/EYL9KASJKQdvSw4KIsWdwG2EcK707z6mIgXORZtXdgYsnLANuy92GgkI8G7k0EuCdLTvlp9Wq7Qq2kutniWo",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYhHv4teBQHJYm3VpFANTcQbluVyRVKS3a_tRYnlnRlqUEaqwckvQ_9m_tRy2rlq9So5gedGK_xZbJP1Q6dQD5eR09wRw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbN9EenW32l8dfYA49NUkmEXAt9_l___m6lO2iAX7jvZZu_va7tgo99QCENe8X8pnBFMiQ4ZQfpBFwpBrJy8F13bMAm--M",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaoQ-9E1zufjUGQYU4RAQxwWFbZOA0-Gud-nI7h2yjN7-09Z0yCG8rC9Hwp__tA6CmeJ3N1c5E1SgrLU4imdDUSg5FFqDFH",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYoP9wyt5AgJc_P9xrjaeyDaluxrx0kikK2Aaid1ixEtKG1olRzTVH002Fiu3fVNNV32Bg3WqBCM72mkxPPU4ehj_3Touk",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYng4XtX3_8TwoL5YnxAg2DIBa2VTsKjl_WDB_CccvrinKwnO7xqxcnV0YSlZ0vs2CMia9-DvUVh9MHaxSG4sb-P9MTJgQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbN891UNKE0y5uFYGpXQHNIAZXK_qhULokXdaBpgWyuVe9ybNbeBvkQDLWerys8vQ3tuVKz5Imtdz_b3VBYBj6Yrg7Xvh4",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb1CtjmIN1BicVH1jO-VeP7qR1wLad43ySMImHzn7w0Xkxc6H8VdZj1ukYrywMEEfjf6735aL8kEbY0gzAo2AEChpyKE-I",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZCrVKvp2yZHOt3SC7CAfnVGxVrAx3tPvlBLX6Y3Iw6n1QA996cXduAgV-suueSmhl5CP4Bh6oN0xQme7DmbcU53phSgw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY1YzWwQoIF9ANCWPPJktliTlmNAztED1lXbkgDD8pQJWXy3HdPQ65KZwHufdC6wyV6J55AnlA1B0N9omCbD0uvyeV0Jdo",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYh5AO4NZKAluJAe9eSwx1Rm9Tax9xmVSebAwZTDJiwWqfPANv4-dDcg7sLIrTaBnaaY7mxW1PcKutZsQUHnHd0EndlZWv2",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY9d9p3juk-3w_MKKTqkgJ93XqfEdGEOgKY8bhz-SLyv1LVAK5rE5ujXevTeilemFyepXSpDi3QNo5AMMO9OQ2GOaoek4GG",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaYCOM-n0HJcoGWy3mVJJVsTywqz7ghg-XAL3f3tQ_wu6oFfs96f11cn9C76I8y4vXgh-THqLuTHZpcAVCaAZ4I_NSyEg",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY_5O_DCt2rfUAWMBotA8A2_HWEI0xfvZnLYUtMPYppKcyHo7ovm9r7hrzRd4-1BX1MgXu65i4rj4Vjvy6pJ1mNS1R_PQ",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ-xD2DDy7JrTDO68T8fikXFaTONS7pozUEvyiaI0ByuxXdGUPjLIjzEW4zfk-aVnfL6RvHROVEmHwCDUyOOXm6mBv0kw",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZP_GAaWPGCIXD0yL_3ovpzQBwC0_J68Dp08ZflzC2imAiL3KTnirpq0MENL5IExDJ0bIg1rhQ5MAuOL5spW9iN9SoRsWY",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha9HvdwHOo7ks4snFC79Gqo0UpctzF_oOy_k7Sq9MuXgdSBV673IdA0hyLMDYqwRqH3Gh5vDRv0VmPswqti5_D5tzIkn9g",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZxCNndrhcv-_F9_Xf312wSKJGPmY8QE4n5kjcAN2PWgPgK0eYxeoDYREf9dB-OxlZnIltuQatQw3XeBvybnEatNQ_ZK93w",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpharml136_onZvKlMrzpTJEc9dONTm8jBJ-lT-NHsVC2GtC90Ouh9YX6ndJVLaftMSD3luX2e1KICEFgM_GRv_6YiHYkVMg"
+  ],
+  "reviews": [
+    {
+      "name": "suman reddy",
+      "avatar": "https://play-lh.googleusercontent.com/a/ACg8ocLYU7WAPKmpjqSXxHIQLzCqrNAcX-qXhPj5H4nfNnwFyBwGCQ=mo",
+      "score": 5,
+      "text": "I really appreciate this excellent credit card management app, especially its offline functionality♥️. I noticed that shared credit limits are handled correctly in Wallets, but the home screen seems to count the same limit twice when two cards share it. Could you please check this? I hope the app will continue to work offline in future updates. Thank you for creating such a useful app😀😀",
+      "date": "2026-12-09T03:43:38.722Z",
+      "reply": "Thank you for your valuable feedback! With every new version, we aim to introduce new features and improve existing ones. Rest assured, the app will always remain offline and ad-free. The dashboard's total credit limit and utilization are intentionally retained as per credit bureau calculation methods to help users monitor over-utilization."
+    },
+    {
+      "name": "Mayur Kachhwah",
+      "avatar": "https://play-lh.googleusercontent.com/a-/ALV-UjWjjcrWDhrDGr5lfNhynGueZgzqB9RJ6PjT2zpWhrNHI6gMQZSS",
+      "score": 5,
+      "text": "Awesome app for managing credit cards! I really love how fast, simple, and intuitive everything is. If possible, I'd like to request one additional feature. It would be great to have a *Task Tracker* that can repeat after a custom number of days (e.g., every 30, 60, or 90 days). This would be very useful for tracking recurring credit card benefits such as: * 🎬 Movie ticket benefits * ✈️ Lounge access * 🎁 Quarterly or annual offers * 💳 Other card-specific recurring benefits",
+      "date": "2026-08-06T22:53:15.341Z",
+      "reply": "Thank you for providing your valuable feedback. Please try milestone tracker in card details, Hopefully that'll cover you feature request as custom and multiple milestones can be added for a card."
+    },
+    {
+      "name": "Rafshad Mahamood",
+      "avatar": "https://play-lh.googleusercontent.com/a-/ALV-UjWPFxvDjRIWwFRN2VS8Kf9_gr6LZuPXiYiTN2XmOMOxQ1D3ZEP6Bg",
+      "score": 5,
+      "text": "awesome app.. just the app i needed to manage my 19 creditcards and its payments. thanks dev... i was almost fed up with excel sheets. just ine thing, pls give the iption to backup file to g drive",
+      "date": "2026-04-08T11:52:34.722Z",
+      "reply": "Thank you for providing your valuable feedback. Please understand cloud backup is not added in app to keep app complete offline and to avoid privacy concerns of users with internet permission."
+    },
+    {
+      "name": "Hansraj Sharma",
+      "avatar": "https://play-lh.googleusercontent.com/a-/ALV-UjVDS7y5NiFBlj7pNnQSQst_d-XValCBZuX5T3my_dk0gNZMrxHm",
+      "score": 5,
+      "text": "Best app for credit billing system",
+      "date": "2026-03-13T10:16:56.793Z",
+      "reply": "Hi, thank you very much for your feedback."
+    },
+    {
+      "name": "Vimal Babu",
+      "avatar": "https://play-lh.googleusercontent.com/a-/ALV-UjVZuR5LZLCKlIaqKtDVcGOzbUqNMBc0p_gZO5D5Wjr8v3DKH4Gg",
+      "score": 5,
+      "text": "I install the app and gave my card information bcs I think its creator is trustworthy & the app is offline & secure. I like it but I have some suggestions. The card variant option is not available. The card name and variant VISA etc should be displayed on the card image just like on a physical card. Major issue is that when using addon card it's mandatory to give full details like CSV but not in main card, don't undrstnd that logic. The last one is that there is no space to keep the pin number.",
+      "date": "2026-01-06T08:42:06.952Z",
+      "reply": "Hi, Thanks for detailed feedback.\nPlease update app to 2.4.1, Included suggestions."
+    },
+    {
+      "name": "Aayush Tripathi",
+      "avatar": "https://play-lh.googleusercontent.com/a/ACg8ocJYJjWJvEwGcEU2IVKkc4vE-HbU7AP6Bk3Q-jmbCXTg3tbVnQ=mo",
+      "score": 5,
+      "text": "App comes in very handy, just what I need ,clutter free, I don't need to remember due dates. For shared limit cards I just divide the limit between them keeping utilization accurate on dashboard. Well Done..👍",
+      "date": "2026-01-04T16:38:39.972Z",
+      "reply": "Thank you so much for your feedback.\nI avoided shared limit in app to bring accurate total limts and utilization according to credit bureaus (Cibil etc.)."
+    },
+    {
+      "name": "Tushar Garg",
+      "avatar": "https://play-lh.googleusercontent.com/a-/ALV-UjWaS6eHHokdxv5mksrBSbgxKndq3RPElhKWa_zQtzuXfR_kHOh7uA",
+      "score": 5,
+      "text": "Best app to track dues designed by beloved kachra seth",
+      "date": "2025-12-21T12:12:58.719Z",
+      "reply": "Thank you so much for your feedback."
+    },
+    {
+      "name": "Abhishek Dhiwar",
+      "avatar": "https://play-lh.googleusercontent.com/a/ACg8ocIVabzRFNpKFmq1iDj5rWhuuU4s2RTLkrX-Kk7peI4TIvBFMg=mo",
+      "score": 5,
+      "text": "Best of luck Entrepreneur uncle 👍",
+      "date": "2025-12-21T10:38:10.287Z",
+      "reply": "Thank you very much. Keep using our app :)"
+    },
+    {
+      "name": "Anoop Kiran A",
+      "avatar": "https://play-lh.googleusercontent.com/a-/ALV-UjUqzSFBaa0oJTwIQj0W0ewBnWOrR9WwHpA9OCqTMaueRxMiW_53lw",
+      "score": 5,
+      "text": "Exceptional. Am update i would like is to integrate shared limit on cards.",
+      "date": "2025-12-16T06:15:06.500Z",
+      "reply": "Hi, Thanks for 5★ review. Share limit feature will conflict with dashboard summary as Utilization and total limit acccording to credit bureau doesn't relay on shared limit."
+    }
+  ],
+  "syncedAt": "2026-12-10T06:29:04.234Z"
+}
