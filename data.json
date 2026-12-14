@@ -6,9 +6,9 @@
   "minInstalls": 1000,
   "score": 4.857143,
   "ratings": 15,
-  "version": "2.5.0",
-  "lastUpdate": 1796668076000,
-  "whatsNew": "What&#39;s New in v2.5.0:<br>• Midnight Classic UI Refresh: Redesigned dashboard, navigation bar, unified dark &amp; light themes, and smoother animations.<br>• Best Card to Use Today: See which card offers the longest interest-free credit period right now.<br>• Share Limit &amp; Split Limit: Configure whether each bank pools credit limits across cards or assigns separate limits.<br>• Enhanced Filters &amp; Dialogs: Added bank &amp; card sub-filters in History, urgency grouping on Dashboard, and other design enhancements.",
+  "version": "2.5.1",
+  "lastUpdate": 1797260507000,
+  "whatsNew": "What&#39;s New in v2.5.1:<br>•  Quick Bug Fix<br>• Midnight Classic UI Refresh: Redesigned app, nav bar, unified dark &amp; light themes, and smoother animations.<br>• Best Card to Use Today: See which card offers the longest interest-free credit period right now.<br>• Share Limit &amp; Split Limit: Configure whether each bank pools credit limits across cards or assigns separate limits.<br>• Enhanced Filters &amp; Dialogs: Added bank &amp; card sub-filters in History, urgency grouping on Dashboard, and other design enhancements.",
   "icon": "https://play-lh.googleusercontent.com/EYL9KASJKQdvSw4KIsWdwG2EcK707z6mIgXORZtXdgYsnLANuy92GgkI8G7k0EuCdLTvlp9Wq7Qq2kutniWo",
   "screenshots": [
     "https://play-lh.googleusercontent.com/pcsb/AEecphYhHv4teBQHJYm3VpFANTcQbluVyRVKS3a_tRYnlnRlqUEaqwckvQ_9m_tRy2rlq9So5gedGK_xZbJP1Q6dQD5eR09wRw",
@@ -104,5 +104,5 @@
       "reply": "Hi, Thanks for 5★ review. Share limit feature will conflict with dashboard summary as Utilization and total limit acccording to credit bureau doesn't relay on shared limit."
     }
   ],
-  "syncedAt": "2026-12-10T06:29:04.234Z"
+  "syncedAt": "2026-12-14T17:50:49.855Z"
 }
